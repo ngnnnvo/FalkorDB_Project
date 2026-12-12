@@ -13,7 +13,7 @@ for i in range(1, 1001):
     accounts.append({
         "id": f"C{i:04d}",
         "owner": f"Khach hang {i}",
-        "role": "Khach hang sach"
+        "role": "Khach hang thong thuong"
     })
 
 graph.query("""
