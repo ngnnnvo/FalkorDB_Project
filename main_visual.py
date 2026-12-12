@@ -12,7 +12,7 @@ accounts = [
     ("A3", "Le Van Cuong", "Trung gian"),
     ("A4", "Pham Thi Dung", "Trung gian"),
     ("A5", "Cong ty TNHH Minh Long", "Vo boc"),
-    ("A6", "Hoang Van Em", "Khach hang sach"),
+    ("A6", "Hoang Van Em", "Khach hang thong thuong"),
 ]
 
 transactions = [
