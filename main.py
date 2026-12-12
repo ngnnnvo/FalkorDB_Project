@@ -4,11 +4,11 @@ db = FalkorDB(host="localhost", port=6379)
 graph = db.select_graph("RuaTien_TV5")
 
 accounts = [
-    ("A1", "Nguyen Van An", "Chu muu"),
-    ("A2", "Tran Thi Binh", "Trung gian"),
-    ("A3", "Le Van Cuong", "Trung gian"),
-    ("A4", "Pham Thi Dung", "Trung gian"),
-    ("A5", "Cong ty TNHH Minh Long", "Vo boc"),
+    ("A1", "Nguyen Van An", "Tai khoan khoi phat"),
+    ("A2", "Tran Thi Binh", "Tai khoan trung gian"),
+    ("A3", "Le Van Cuong", "Tai khoan trung gian"),
+    ("A4", "Pham Thi Dung", "Tai khoan trung gian"),
+    ("A5", "Cong ty TNHH Minh Long", "Tai khoan trung gian nghi van"),
     ("A6", "Hoang Van Em", "Khach hang thong thuong"),
 ]
 
